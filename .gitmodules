@@ -1,0 +1,6 @@
+[submodule "marketglot"]
+	path = marketglot
+	url = git@github.com:suenot/marketglot.git
+[submodule "marketglot-web"]
+	path = marketglot-web
+	url = git@github.com:suenot/marketglot-web.git

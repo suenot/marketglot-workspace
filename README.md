@@ -1,0 +1,36 @@
+# marketglot-workspace
+
+Meta-repo of Marketglot: research on neural networks that read the market as text, and the site that shows it, [marketglog.marketmaker.cc](https://marketglog.marketmaker.cc).
+
+## Components
+
+| Submodule | Version | What |
+|---|---|---|
+| [marketglot](marketglot) | 0.3.1 | Nine research projects in Python (PyTorch): tokenizers, encoders, models, backtests, reports. One repo, because the projects import each other. |
+| [marketglot-web](marketglot-web) | 0.1.0 | The site: SolidJS 2, static files on Cloudflare Workers assets, no backend. |
+
+## Architecture
+
+```
+BTCUSDT 1m candles ─▶ marketglot ─▶ checkpoints, decisions, trades (local, not in git)
+                                          │
+                                          │ marketglot-web/scripts/export_data.py, run by hand
+                                          ▼
+                      marketglot-web/src/data/*.json (in git)
+                                          │ ./deploy.sh
+                                          ▼
+                      marketglog.marketmaker.cc (static files, everything is counted in the browser)
+```
+
+The site never calls the research code. The only contract between them is the set of JSON files, and the tests of `marketglot-web` compare its tokenizer and money math with values made by the Python code.
+
+## Work with the workspace
+
+```sh
+git clone --recurse-submodules git@github.com:suenot/marketglot-workspace.git
+cd marketglot-workspace/marketglot-web && bun install && bun run dev
+```
+
+The research projects are described in [marketglot/README.md](marketglot/README.md) and [marketglot/docs/README.md](marketglot/docs/README.md).
+
+Release flow: release a component (version, CHANGELOG, tag, push), then move its submodule pointer here and add a workspace release entry to `CHANGELOG.md`.
