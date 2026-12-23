@@ -1,13 +1,13 @@
 # marketglot-workspace
 
-Meta-repo of Marketglot: research on neural networks that read the market as text, and the site that shows it, [marketglog.marketmaker.cc](https://marketglog.marketmaker.cc).
+Meta-repo of Marketglot: research on neural networks that read the market as text, and the site that shows it, [marketglot.marketmaker.cc](https://marketglot.marketmaker.cc).
 
 ## Components
 
 | Submodule | Version | What |
 |---|---|---|
-| [marketglot](marketglot) | 0.3.1 | Nine research projects in Python (PyTorch): tokenizers, encoders, models, backtests, reports. One repo, because the projects import each other. |
-| [marketglot-web](marketglot-web) | 0.1.0 | The site: SolidJS 2, static files on Cloudflare Workers assets, no backend. |
+| [marketglot](marketglot) | 0.3.2 | Nine research projects in Python (PyTorch): tokenizers, encoders, models, backtests, reports. One repo, because the projects import each other. |
+| [marketglot-web](marketglot-web) | 0.1.1 | The site: SolidJS 2, static files on Cloudflare Workers assets, no backend. |
 
 ## Architecture
 
@@ -19,7 +19,7 @@ BTCUSDT 1m candles ─▶ marketglot ─▶ checkpoints, decisions, trades (loca
                       marketglot-web/src/data/*.json (in git)
                                           │ ./deploy.sh
                                           ▼
-                      marketglog.marketmaker.cc (static files, everything is counted in the browser)
+                      marketglot.marketmaker.cc (static files, everything is counted in the browser)
 ```
 
 The site never calls the research code. The only contract between them is the set of JSON files, and the tests of `marketglot-web` compare its tokenizer and money math with values made by the Python code.
@@ -27,7 +27,7 @@ The site never calls the research code. The only contract between them is the se
 ## Work with the workspace
 
 ```sh
-git clone --recurse-submodules git@github.com:suenot/marketglot-workspace.git
+git clone --recurse-submodules https://github.com/suenot/marketglot-workspace.git
 cd marketglot-workspace/marketglot-web && bun install && bun run dev
 ```
 
