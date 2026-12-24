@@ -4,6 +4,20 @@ Workspace releases of Marketglot. Each entry lists the component versions it pin
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-24
+
+### Added
+- An audit of the research: what holds, what does not, the bugs found and the roadmap. It is the first report linked on the site.
+- Cheap baselines tested walk-forward. They show no direction edge after costs, and a usable forecast of volatility for the next hour.
+
+### Changed
+- The research repo is one installable Python package with shared code, one backtest engine and CI. Candles are read from `MARKETGLOT_DATA` or `marketglot/data`.
+- The site shows the order book project as code that is not trained yet, and says what changes next.
+- Components: marketglot 0.6.1, marketglot-web 0.1.2.
+
+### Fixed
+- Bugs in the indicator tokens, the mixture of experts config, the order book sampler and the Kronos data preparation. The list is in the marketglot changelog, versions 0.4.0 to 0.6.1.
+
 ## [0.2.0] - 2026-12-23
 
 ### Changed
