@@ -4,6 +4,14 @@ Workspace releases of Marketglot. Each entry lists the component versions it pin
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-24
+
+### Added
+- A third data source for the research: book depth and open interest from the daily files of the Binance archive. On the cheap baselines it gives no direction edge after costs (-14.6 bps per trade) and makes the volatility forecast worse (4.4% higher error). Step 1 of the roadmap is closed.
+
+### Changed
+- Components: marketglot 0.8.0, marketglot-web 0.1.2.
+
 ## [0.4.0] - 2026-12-24
 
 ### Added
