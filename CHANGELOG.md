@@ -4,6 +4,14 @@ Workspace releases of Marketglot. Each entry lists the component versions it pin
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-24
+
+### Added
+- A second data source for the research: order flow by minute, made from the Binance archive of trades. On the cheap baselines it does not give a direction edge after costs (-16.1 bps per trade) and makes the volatility forecast slightly better (1.8% lower error).
+
+### Changed
+- Components: marketglot 0.7.0, marketglot-web 0.1.2.
+
 ## [0.3.1] - 2026-12-24
 
 ### Fixed
