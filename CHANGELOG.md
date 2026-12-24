@@ -4,6 +4,15 @@ Workspace releases of Marketglot. Each entry lists the component versions it pin
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-24
+
+### Fixed
+- The clone command in the README works for everyone: it takes only the research repo, because the repository of the site is private.
+
+### Changed
+- The git history of marketglot was rewritten, so its commit ids and tags changed. Clone it again instead of pulling into an older clone. The code and the version are the same.
+- Components: marketglot 0.6.1, marketglot-web 0.1.2.
+
 ## [0.3.0] - 2026-12-24
 
 ### Added

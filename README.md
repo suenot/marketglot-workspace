@@ -7,7 +7,7 @@ Meta-repo of Marketglot: research on neural networks that read the market as tex
 | Submodule | Version | What |
 |---|---|---|
 | [marketglot](marketglot) | 0.6.1 | One Python package (PyTorch) with nine research projects: tokenizers, encoders, models. Shared code and one backtest engine, cheap baselines tested walk-forward, reports, CI. |
-| [marketglot-web](marketglot-web) | 0.1.2 | The site: SolidJS 2, static files on Cloudflare Workers assets, no backend. |
+| marketglot-web (private repository) | 0.1.2 | The site: SolidJS 2, static files on Cloudflare Workers assets, no backend. |
 
 ## Architecture
 
@@ -27,8 +27,16 @@ The site never calls the research code. The only contract between them is the se
 ## Work with the workspace
 
 ```sh
-git clone --recurse-submodules https://github.com/suenot/marketglot-workspace.git
-cd marketglot-workspace/marketglot-web && bun install && bun run dev
+git clone https://github.com/suenot/marketglot-workspace.git
+cd marketglot-workspace
+git submodule update --init marketglot
+```
+
+This gives the whole research part. The repository of the site is private, so a recursive clone stops with an error without access to it. With access:
+
+```sh
+git submodule update --init marketglot-web
+cd marketglot-web && bun install && bun run dev
 ```
 
 The research projects are described in [marketglot/README.md](marketglot/README.md) and [marketglot/docs/README.md](marketglot/docs/README.md). What works, what does not and what comes next: the [audit of December 2026](marketglot/docs/research/audit-2026-12.md) and the [roadmap](marketglot/projects.md#roadmap).
