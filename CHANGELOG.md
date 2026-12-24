@@ -7,7 +7,7 @@ Workspace releases of Marketglot. Each entry lists the component versions it pin
 ## [0.6.0] - 2026-12-24
 
 ### Added
-- A ledger of every tested configuration in the research repo. The best one is corrected for the number of tries: after costs it has a Sharpe ratio of -1.22 a year, where luck alone would give 1.37. From now on a search passes only with a deflated Sharpe ratio of at least 0.95. Step 2 of the roadmap is closed.
+- A ledger of every baseline configuration tested since marketglot 0.7.0. The networks and earlier baselines are not in it. The best of its 22 direction configurations is corrected for the number of tries: after costs it has a Sharpe ratio of -1.22 a year, where luck alone would give 1.37. From now on a search passes only with a deflated Sharpe ratio of at least 0.95. Step 2 of the roadmap is closed.
 
 ### Changed
 - Components: marketglot 0.9.0, marketglot-web 0.1.2.

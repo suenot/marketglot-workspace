@@ -6,7 +6,7 @@ Meta-repo of Marketglot: research on neural networks that read the market as tex
 
 | Submodule | Version | What |
 |---|---|---|
-| [marketglot](marketglot) | 0.9.0 | One Python package (PyTorch) with nine research projects: tokenizers, encoders, models. Shared code and one backtest engine, cheap baselines on candles, order flow, book depth and open interest tested walk-forward, a ledger of every tested configuration, reports, CI. |
+| [marketglot](marketglot) | 0.9.0 | One Python package (PyTorch) with nine research projects: tokenizers, encoders, models. Shared code and one backtest engine, cheap baselines on candles, order flow, book depth and open interest tested walk-forward, a ledger of every baseline configuration tested since 0.7.0, reports, CI. |
 | marketglot-web (private repository) | 0.1.2 | The site: SolidJS 2, static files on Cloudflare Workers assets, no backend. |
 
 ## Architecture
