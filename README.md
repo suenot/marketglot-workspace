@@ -6,8 +6,8 @@ Meta-repo of Marketglot: research on neural networks that read the market as tex
 
 | Submodule | Version | What |
 |---|---|---|
-| [marketglot](marketglot) | 0.3.2 | Nine research projects in Python (PyTorch): tokenizers, encoders, models, backtests, reports. One repo, because the projects import each other. |
-| [marketglot-web](marketglot-web) | 0.1.1 | The site: SolidJS 2, static files on Cloudflare Workers assets, no backend. |
+| [marketglot](marketglot) | 0.6.1 | One Python package (PyTorch) with nine research projects: tokenizers, encoders, models. Shared code and one backtest engine, cheap baselines tested walk-forward, reports, CI. |
+| [marketglot-web](marketglot-web) | 0.1.2 | The site: SolidJS 2, static files on Cloudflare Workers assets, no backend. |
 
 ## Architecture
 
@@ -31,6 +31,6 @@ git clone --recurse-submodules https://github.com/suenot/marketglot-workspace.gi
 cd marketglot-workspace/marketglot-web && bun install && bun run dev
 ```
 
-The research projects are described in [marketglot/README.md](marketglot/README.md) and [marketglot/docs/README.md](marketglot/docs/README.md).
+The research projects are described in [marketglot/README.md](marketglot/README.md) and [marketglot/docs/README.md](marketglot/docs/README.md). What works, what does not and what comes next: the [audit of December 2026](marketglot/docs/research/audit-2026-12.md) and the [roadmap](marketglot/projects.md#roadmap).
 
 Release flow: release a component (version, CHANGELOG, tag, push), then move its submodule pointer here and add a workspace release entry to `CHANGELOG.md`.
